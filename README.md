@@ -1,13 +1,15 @@
 <h1 align="center">Hi 👋, I'm Nguyễn Phước Thịnh</h1>
-<h3 align="center">A passionate student from Vietnam | Defense & Security Enthusiast | Aspiring Developer</h3>
+<h6 align="center">
+I am passionate about backend development and enjoy building scalable applications using Java and Spring technologies. </h6>
 
 ---
 
 ### 🚀 About Me
-- 🌱 I’m currently learning **Java, Spring Boot, React, SQL, MongoDB**
-- 💻 Interested in **Web Development & Security**
-- 🎯 Goal: Build useful apps and improve coding skills
-- 📫 How to reach me: **nguyenphuocthinh020@gmail.com**
+- Fourth-year IT Student at IUH
+- Backend Developer
+- Currently learning Microservices, Kafka, Distributed Systems and System Design
+- Interested in Software Architecture and Backend Engineering
+- How to reach me: **nguyenphuocthinh020@gmail.com**
 
 ---
 
@@ -17,8 +19,6 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Java-orange?style=for-the-badge&logo=java&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 </p>
 
 #### 🌐 Frontend
@@ -71,3 +71,15 @@
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
+
+"Clean code always looks like it was written by someone who cares."
+
+### Repositories 
+
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ngphthinh&repo=backend-flowerstore)](https://github.com/ngphthinh/backend-flowerstore)
+
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ngphthinh&repo=shop-vibe)](https://github.com/ngphthinh/shop-vibe-be.git)
+
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=ngphthinh&repo=daotien-hotel-management)](https://github.com/ngphthinh/daotien-hotel-management.git)
+
+
